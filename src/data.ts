@@ -5,7 +5,7 @@
 
 import { Project, ServiceGroup } from './types';
 
-export const HERO_BG_IMAGE = '/src/assets/images/thabiso_hero_bg_1783182389749.jpg';
+export const HERO_BG_IMAGE = '/images/thabiso_hero_bg_1783182389749.jpg';
 
 export const PROJECTS: Project[] = [
   {
@@ -13,7 +13,7 @@ export const PROJECTS: Project[] = [
     title: 'Tlotlego Harry Properties',
     category: 'Real Estate Platform',
     discipline: 'Systems',
-    image: '/src/assets/images/tlotlego_harry_properties_hero_1783256591131.jpg',
+    image: '/images/tlotlego_harry_properties_hero_1783256591131.jpg',
     description: 'A premium real estate platform featuring curated listings, sleek search and advanced filtering interfaces, and seamless inquiry services for South Africa\'s leading estates.',
     year: '2025',
     client: 'Tlotlego Harry Properties'
@@ -23,7 +23,7 @@ export const PROJECTS: Project[] = [
     title: 'Umemulo Ka Ayanda',
     category: 'Ceremony Stationery',
     discipline: 'Craft',
-    image: '/src/assets/images/umemulo_ayanda_invitation_1783255712538.jpg',
+    image: '/images/umemulo_ayanda_invitation_1783255712538.jpg',
     description: 'A deeply personalized, vibrant traditional coming-of-age ceremony invitation featuring a custom portrait and intricate South African geometric mandala patterns.',
     year: '2022',
     client: 'The Ngidi Family'
@@ -33,7 +33,7 @@ export const PROJECTS: Project[] = [
     title: 'Maluti Jazz Festival',
     category: 'Posters & Collateral',
     discipline: 'Craft',
-    image: '/src/assets/images/maluti_jazz_festival_poster_1783256004713.jpg',
+    image: '/images/maluti_jazz_festival_poster_1783256004713.jpg',
     description: 'Vibrant promotional poster combining bold grotesque typography with stylized silhouettes of musicians and the majestic Maluti mountain peaks.',
     year: '2024',
     client: 'Maluti Arts Council'
@@ -63,7 +63,7 @@ export const PROJECTS: Project[] = [
     title: 'Lumina Content Engine',
     category: 'AI Automation',
     discipline: 'Systems',
-    image: '/src/assets/images/lumina_automation_flow_1783254993754.jpg',
+    image: '/images/lumina_automation_flow_1783254993754.jpg',
     description: 'An automated translation and formatting pipeline using Gemini models to distribute multilingual media assets.',
     year: '2025',
     client: 'Lumina Media Group'
