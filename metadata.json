@@ -1,0 +1,6 @@
+{
+  "name": "Thabiso Graphics",
+  "description": "A single-page portfolio website for Thabiso Graphics, a global design and technology studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
